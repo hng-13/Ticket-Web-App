@@ -31,7 +31,7 @@ export default function Dashboard({ onNavigate }) {
         gap: 20,
         marginBottom: 40
       }}>
-        <div style={{ background: "#006400", color: "white", padding: 20, borderRadius: 10 }}>
+        <div style={{ background: "#000064", color: "white", padding: 20, borderRadius: 10 }}>
           <h3>Total Tickets</h3>
           <p style={{ fontSize: 28 }}>{total}</p>
         </div>
@@ -48,7 +48,7 @@ export default function Dashboard({ onNavigate }) {
       <button
         onClick={() => onNavigate("tickets")}
         style={{
-          background: "#006400",
+          background: "#000064",
           color: "white",
           padding: "14px 30px",
           borderRadius: 6,

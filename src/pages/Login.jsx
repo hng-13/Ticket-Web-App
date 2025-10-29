@@ -44,14 +44,14 @@ export default function Login({ onNavigate }) {
           {errors.password && <small style={{ color: "red" }}>{errors.password}</small>}
         </div>
         {errors.form && <div style={{ color: "red" }}>{errors.form}</div>}
-        <button type="submit" style={{ width: "100%", background: "#006400", color: "white", padding: 14, borderRadius: 6 }}>
+        <button type="submit" style={{ width: "100%", background: "#000064", color: "white", padding: 14, borderRadius: 6 }}>
           Login
         </button>
       </form>
 
       <p style={{ textAlign: "center", marginTop: 20 }}>
         Don’t have an account?{" "}
-        <button onClick={() => onNavigate("signup")} style={{ background: "none", border: "none", color: "#006400" }}>
+        <button onClick={() => onNavigate("signup")} style={{ background: "none", border: "none", color: "#000064" }}>
           Sign up
         </button>
       </p>

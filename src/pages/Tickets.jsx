@@ -79,7 +79,7 @@ export default function Tickets({ onNavigate }) {
             padding: 16,
             borderRadius: 8,
             background: "#f8f9fa",
-            borderLeft: `6px solid ${ticket.status === "open" ? "#006400" : "#999"}`
+            borderLeft: `6px solid ${ticket.status === "open" ? "#000064" : "#999"}`
           }}>
             <h4>{ticket.title}</h4>
             <p>{ticket.description}</p>
@@ -100,7 +100,7 @@ export default function Tickets({ onNavigate }) {
         onClick={() => onNavigate("dashboard")}
         style={{
           marginTop: 40,
-          background: "#006400",
+          background: "#000064",
           color: "white",
           padding: "12px 30px",
           borderRadius: 6,

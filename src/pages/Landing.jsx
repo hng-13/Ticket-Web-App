@@ -5,7 +5,7 @@ export default function Landing({ onNavigate }) {
     <>
       <section style={{
         position: 'relative',
-        background: 'linear-gradient(135deg, #006400 30%, #ff6347 100%)',
+        background: 'linear-gradient(135deg, #000064 30%, #ff6347 100%)',
         color: 'white',
         padding: '100px 20px 200px',
         overflow: 'hidden'
@@ -52,7 +52,7 @@ export default function Landing({ onNavigate }) {
                 onClick={() => onNavigate('login')}
                 style={{
                   background: 'white',
-                  color: '#006400',
+                  color: '#000064',
                   padding: '14px 32px',
                   borderRadius: 30,
                   border: 'none',
@@ -116,9 +116,9 @@ export default function Landing({ onNavigate }) {
           gap: 24
         }}>
           {[
-            { title: 'Easy to Use', desc: 'Intuitive interface designed for quick ticket management' },
-            { title: 'Fully Responsive', desc: 'Works seamlessly on desktop, tablet, and mobile devices' },
-            { title: 'Secure & Reliable', desc: 'Your data is protected with industry-standard security' }
+            { title: 'Simple & Efficient', desc: 'Streamlined interface for rapid ticket handling and organization' },
+            { title: 'Cross-Platform Compatible', desc: 'Optimized performance across all devices and operating systems' },
+            { title: 'Safe & Trustworthy', desc: 'Advanced encryption and protection for your sensitive information' }
           ].map((feature, i) => (
             <div key={i} style={{
               background: 'white',
@@ -127,7 +127,7 @@ export default function Landing({ onNavigate }) {
               boxShadow: '0 4px 12px rgba(0,0,0,0.1)',
               textAlign: 'center'
             }}>
-              <h3 style={{ fontSize: '1.5rem', marginBottom: 12, color: '#006400' }}>
+              <h3 style={{ fontSize: '1.5rem', marginBottom: 12, color: '#000064' }}>
                 {feature.title}
               </h3>
               <p style={{ color: '#6b7280' }}>{feature.desc}</p>

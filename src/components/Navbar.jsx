@@ -13,7 +13,7 @@ export default function Navbar({ currentPage, onNavigate }) {
 
   return (
     <header style={{
-      background: '#006400', color: 'white', padding: '16px 0',
+      background: '#000064', color: 'white', padding: '16px 0',
       boxShadow: '0 2px 8px rgba(0,0,0,0.1)'
     }}>
       <div style={{

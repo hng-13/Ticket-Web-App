@@ -60,7 +60,7 @@ export default function Signup({ onNavigate }) {
 
       <p style={{ textAlign: "center", marginTop: 20 }}>
         Already have an account?{" "}
-        <button onClick={() => onNavigate("login")} style={{ background: "none", border: "none", color: "#006400" }}>
+        <button onClick={() => onNavigate("login")} style={{ background: "none", border: "none", color: "#000064" }}>
           Login
         </button>
       </p>
